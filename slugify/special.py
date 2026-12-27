@@ -53,3 +53,15 @@ GREEK = add_uppercase_char(_GREEK)
 
 # Pre translations
 PRE_TRANSLATIONS = CYRILLIC + GERMAN + GREEK
+
+# Custom addition (fork): keep the meaning of common symbols in English slugs.
+# Usage: slugify('50% off', replacements=SYMBOL_WORDS, replacement_stage='pre')
+SYMBOL_WORDS = [
+    ('&', ' and '),
+    ('%', ' percent '),
+    ('+', ' plus '),
+    ('@', ' at '),
+    ('€', ' euro '),
+    ('$', ' dollar '),
+    ('£', ' pound '),
+]
